@@ -15,14 +15,15 @@ from pathlib import Path
 from zipfile import ZIP_DEFLATED, ZipFile
 
 from assembly_map import locator, read_ipc
+from purchasing import read_rows, write_purchasing
 
 
 ROOT = Path(__file__).resolve().parents[1]
 PROJECT = ROOT / "KiCad" / "SignalStreamer"
 BARE_LAYERS = "F.Cu,B.Cu,F.Mask,B.Mask,F.Silkscreen,B.Silkscreen,Edge.Cuts"
 VARIANTS = ("SMD-PCBA", "THT-Kit")
-BOM_FIELDS = "Reference,Value,Manufacturer,Manufacturer PN,Footprint,Assembly,Description,Qty per board,Unit,Link"
-BOM_LABELS = "Ref,Value,Manufacturer,MPN,Footprint,Assembly,Description,Amount,Unit,Source"
+BOM_FIELDS = "Reference,Value,Manufacturer,Manufacturer PN,Footprint,Assembly,Description,Qty per board,Unit,Link,Digi-Key Part No."
+BOM_LABELS = "Ref,Value,Manufacturer,MPN,Footprint,Assembly,Description,Amount,Unit,Source,DigiKey"
 
 SMD_TO_THT = {
     f"{kind}{number}": f"{kind}{number + 100}"
@@ -97,11 +98,6 @@ def check_footprints(doc):
             raise ValueError(f"Pin-to-net mismatch for {a} / {b}: {nets[a]} / {nets[b]}")
 
 
-def read_rows(path):
-    with path.open(encoding="utf-8-sig", newline="") as stream:
-        return list(csv.DictReader(stream))
-
-
 def write_order(path, rows):
     # Wound components are assembled from the cores, tube and wire already in the order.
     grouping = defaultdict(list)
@@ -109,14 +105,15 @@ def write_order(path, rows):
         if row["Assembly"] != "Wind and install":
             key = tuple(row[field] for field in ("Value", "Manufacturer", "MPN", "Footprint",
                                                  "Assembly", "Description", "Source"))
-            grouping[key + (row["Unit"] or "piece",)].append(row)
+            grouping[key + (row["Unit"] or "piece", row["DigiKey"])].append(row)
     with path.open("w", newline="", encoding="utf-8") as stream:
         writer = csv.writer(stream, lineterminator="\n")
         writer.writerow(("References", "Quantity per unit", "Unit", "Value", "Manufacturer",
-                         "Manufacturer part number", "Footprint", "Assembly", "Description", "Source"))
-        for (*fields, unit), group in grouping.items():
+                         "Manufacturer part number", "Footprint", "Assembly", "Description", "Source",
+                         "DigiKey Part Number"))
+        for (*fields, unit, digikey), group in grouping.items():
             quantity = sum(Decimal(row["Amount"] or "1") for row in group)
-            writer.writerow((", ".join(row["Ref"] for row in group), quantity, unit, *fields))
+            writer.writerow((", ".join(row["Ref"] for row in group), quantity, unit, *fields, digikey))
 
 
 def plot_bare_board(cli, board, destination, variant=None):
@@ -198,6 +195,8 @@ def export(cli, output, work, project=PROJECT):
     if (populations["SMD-PCBA"] != shared | set(SMD_TO_THT) | {f"LP{i}" for i in range(1, 6)}
             or populations["THT-Kit"] != shared | set(SMD_TO_THT.values())):
         raise ValueError("Variant population differs from the Rev 1.2 assembly design")
+
+    write_purchasing(output)
 
 
 def main():

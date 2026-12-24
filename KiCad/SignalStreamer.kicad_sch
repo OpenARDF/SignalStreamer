@@ -2544,7 +2544,7 @@
 		)
 		(uuid "e54ade0b-d3ed-59bb-856a-22c1decaa344")
 	)
-	(text "T101: T130-2\n      Pri: 54T #24\n      Sec: 2T #22"
+	(text "T101: T130-2\n      Pri: 54T #24\n      Sec: 2T #24"
 		(exclude_from_sim no)
 		(at 40.386 94.488 0)
 		(effects
@@ -5013,7 +5013,7 @@
 				)
 			)
 		)
-		(property "Digi-Key Part No." ""
+		(property "Digi-Key Part No." "470QBK-ND"
 			(at 38.1 263.03 0)
 			(hide yes)
 			(show_name no)
@@ -5024,7 +5024,7 @@
 				)
 			)
 		)
-		(property "Link" ""
+		(property "Link" "https://www.digikey.com/en/products/detail/yageo/CFR-25JB-52-470R/2211"
 			(at 38.1 263.03 0)
 			(hide yes)
 			(show_name no)
@@ -5152,7 +5152,7 @@
 				)
 			)
 		)
-		(property "Digi-Key Part No." ""
+		(property "Digi-Key Part No." "399-9741-ND"
 			(at 109.22 202.07 0)
 			(hide yes)
 			(show_name no)
@@ -5185,7 +5185,7 @@
 				)
 			)
 		)
-		(property "Link" ""
+		(property "Link" "https://www.digikey.com/en/products/detail/kemet/C315C474K5R5TA/3726125"
 			(at 109.22 202.07 0)
 			(hide yes)
 			(show_name no)
@@ -5291,7 +5291,7 @@
 				)
 			)
 		)
-		(property "Digi-Key Part No." ""
+		(property "Digi-Key Part No." "754-1264-ND"
 			(at 322.58 232.55 0)
 			(hide yes)
 			(show_name no)
@@ -5302,7 +5302,7 @@
 				)
 			)
 		)
-		(property "Link" ""
+		(property "Link" "https://www.digikey.com/en/products/detail/kingbright/WP7113ID/1747663"
 			(at 322.58 232.55 0)
 			(hide yes)
 			(show_name no)
@@ -5430,7 +5430,7 @@
 				)
 			)
 		)
-		(property "Digi-Key Part No." ""
+		(property "Digi-Key Part No." "1N4148-TAPCT-ND"
 			(at 38.1 247.79 0)
 			(hide yes)
 			(show_name no)
@@ -5463,7 +5463,7 @@
 				)
 			)
 		)
-		(property "Link" ""
+		(property "Link" "https://www.digikey.com/en/products/detail/vishay-general-semiconductor-diodes-division/1N4148-TAP/3104053"
 			(at 38.1 247.79 0)
 			(hide yes)
 			(show_name no)
@@ -5765,7 +5765,7 @@
 				)
 			)
 		)
-		(property "Link" "https://www.digikey.com/en/products/detail/diodes-incorporated/1N4148W-7-F/814371"
+		(property "Link" "https://www.digikey.com/en/products/detail/diodes-incorporated/1N4148W-7-F/815280"
 			(at 187.96 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -6325,7 +6325,7 @@
 				)
 			)
 		)
-		(property "Link" ""
+		(property "Link" "https://www.digikey.com/en/products/detail/liteon/LTST-C170KRKT/386779"
 			(at 161.29 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -6453,7 +6453,7 @@
 				)
 			)
 		)
-		(property "Digi-Key Part No." ""
+		(property "Digi-Key Part No." "754-1264-ND"
 			(at 251.46 217.31 0)
 			(hide yes)
 			(show_name no)
@@ -6464,7 +6464,7 @@
 				)
 			)
 		)
-		(property "Link" ""
+		(property "Link" "https://www.digikey.com/en/products/detail/kingbright/WP7113ID/1747663"
 			(at 251.46 217.31 0)
 			(hide yes)
 			(show_name no)
@@ -6880,7 +6880,7 @@
 				)
 			)
 		)
-		(property "Digi-Key Part No." ""
+		(property "Digi-Key Part No." "1N4148-TAPCT-ND"
 			(at 322.58 217.31 0)
 			(hide yes)
 			(show_name no)
@@ -6891,7 +6891,7 @@
 				)
 			)
 		)
-		(property "Link" ""
+		(property "Link" "https://www.digikey.com/en/products/detail/vishay-general-semiconductor-diodes-division/1N4148-TAP/3104053"
 			(at 322.58 217.31 0)
 			(hide yes)
 			(show_name no)
@@ -7019,7 +7019,7 @@
 				)
 			)
 		)
-		(property "Digi-Key Part No." ""
+		(property "Digi-Key Part No." "470QBK-ND"
 			(at 180.34 247.79 0)
 			(hide yes)
 			(show_name no)
@@ -7030,7 +7030,7 @@
 				)
 			)
 		)
-		(property "Link" ""
+		(property "Link" "https://www.digikey.com/en/products/detail/yageo/CFR-25JB-52-470R/2211"
 			(at 180.34 247.79 0)
 			(hide yes)
 			(show_name no)
@@ -7719,7 +7719,7 @@
 				)
 			)
 		)
-		(property "Digi-Key Part No." ""
+		(property "Digi-Key Part No." "1N4148-TAPCT-ND"
 			(at 251.46 232.55 0)
 			(hide yes)
 			(show_name no)
@@ -7752,7 +7752,7 @@
 				)
 			)
 		)
-		(property "Link" ""
+		(property "Link" "https://www.digikey.com/en/products/detail/vishay-general-semiconductor-diodes-division/1N4148-TAP/3104053"
 			(at 251.46 232.55 0)
 			(hide yes)
 			(show_name no)
@@ -7891,7 +7891,7 @@
 				)
 			)
 		)
-		(property "Link" ""
+		(property "Link" "https://www.digikey.com/en/products/detail/liteon/LTST-C170KRKT/386779"
 			(at 203.2 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -8019,7 +8019,7 @@
 				)
 			)
 		)
-		(property "Digi-Key Part No." ""
+		(property "Digi-Key Part No." "754-1264-ND"
 			(at 38.1 232.55 0)
 			(hide yes)
 			(show_name no)
@@ -8030,7 +8030,7 @@
 				)
 			)
 		)
-		(property "Link" ""
+		(property "Link" "https://www.digikey.com/en/products/detail/kingbright/WP7113ID/1747663"
 			(at 38.1 232.55 0)
 			(hide yes)
 			(show_name no)
@@ -8158,7 +8158,7 @@
 				)
 			)
 		)
-		(property "Digi-Key Part No." ""
+		(property "Digi-Key Part No." "399-9741-ND"
 			(at 109.22 186.83 0)
 			(hide yes)
 			(show_name no)
@@ -8191,7 +8191,7 @@
 				)
 			)
 		)
-		(property "Link" ""
+		(property "Link" "https://www.digikey.com/en/products/detail/kemet/C315C474K5R5TA/3726125"
 			(at 109.22 186.83 0)
 			(hide yes)
 			(show_name no)
@@ -8856,7 +8856,7 @@
 				)
 			)
 		)
-		(property "Link" ""
+		(property "Link" "https://www.digikey.com/en/products/detail/amphenol-rf/31-5431/80179"
 			(at 121.92 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -9230,7 +9230,7 @@
 				)
 			)
 		)
-		(property "Digi-Key Part No." ""
+		(property "Digi-Key Part No." "399-9741-ND"
 			(at 251.46 202.07 0)
 			(hide yes)
 			(show_name no)
@@ -9263,7 +9263,7 @@
 				)
 			)
 		)
-		(property "Link" ""
+		(property "Link" "https://www.digikey.com/en/products/detail/kemet/C315C474K5R5TA/3726125"
 			(at 251.46 202.07 0)
 			(hide yes)
 			(show_name no)
@@ -10029,7 +10029,7 @@
 				)
 			)
 		)
-		(property "Digi-Key Part No." ""
+		(property "Digi-Key Part No." "754-1264-ND"
 			(at 109.22 247.79 0)
 			(hide yes)
 			(show_name no)
@@ -10040,7 +10040,7 @@
 				)
 			)
 		)
-		(property "Link" ""
+		(property "Link" "https://www.digikey.com/en/products/detail/kingbright/WP7113ID/1747663"
 			(at 109.22 247.79 0)
 			(hide yes)
 			(show_name no)
@@ -10179,7 +10179,7 @@
 				)
 			)
 		)
-		(property "Link" ""
+		(property "Link" "https://www.digikey.com/en/products/detail/liteon/LTST-C170KRKT/386779"
 			(at 243.84 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -10591,7 +10591,7 @@
 				)
 			)
 		)
-		(property "Digi-Key Part No." ""
+		(property "Digi-Key Part No." "470QBK-ND"
 			(at 322.58 247.79 0)
 			(hide yes)
 			(show_name no)
@@ -10602,7 +10602,7 @@
 				)
 			)
 		)
-		(property "Link" ""
+		(property "Link" "https://www.digikey.com/en/products/detail/yageo/CFR-25JB-52-470R/2211"
 			(at 322.58 247.79 0)
 			(hide yes)
 			(show_name no)
@@ -10886,7 +10886,7 @@
 				)
 			)
 		)
-		(property "Link" ""
+		(property "Link" "https://www.digikey.com/en/products/detail/liteon/LTST-C170KRKT/386779"
 			(at 222.25 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -11014,7 +11014,7 @@
 				)
 			)
 		)
-		(property "Digi-Key Part No." ""
+		(property "Digi-Key Part No." "399-9741-ND"
 			(at 38.1 217.31 0)
 			(hide yes)
 			(show_name no)
@@ -11047,7 +11047,7 @@
 				)
 			)
 		)
-		(property "Link" ""
+		(property "Link" "https://www.digikey.com/en/products/detail/kemet/C315C474K5R5TA/3726125"
 			(at 38.1 217.31 0)
 			(hide yes)
 			(show_name no)
@@ -11153,7 +11153,7 @@
 				)
 			)
 		)
-		(property "Digi-Key Part No." ""
+		(property "Digi-Key Part No." "399-9741-ND"
 			(at 180.34 202.07 0)
 			(hide yes)
 			(show_name no)
@@ -11186,7 +11186,7 @@
 				)
 			)
 		)
-		(property "Link" ""
+		(property "Link" "https://www.digikey.com/en/products/detail/kemet/C315C474K5R5TA/3726125"
 			(at 180.34 202.07 0)
 			(hide yes)
 			(show_name no)
@@ -11292,7 +11292,7 @@
 				)
 			)
 		)
-		(property "Digi-Key Part No." ""
+		(property "Digi-Key Part No." "399-9741-ND"
 			(at 322.58 202.07 0)
 			(hide yes)
 			(show_name no)
@@ -11325,7 +11325,7 @@
 				)
 			)
 		)
-		(property "Link" ""
+		(property "Link" "https://www.digikey.com/en/products/detail/kemet/C315C474K5R5TA/3726125"
 			(at 322.58 202.07 0)
 			(hide yes)
 			(show_name no)
@@ -11442,7 +11442,7 @@
 				)
 			)
 		)
-		(property "Link" ""
+		(property "Link" "https://www.digikey.com/en/products/detail/liteon/LTST-C170KRKT/386779"
 			(at 181.61 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -11603,7 +11603,7 @@
 				)
 			)
 		)
-		(property "Link" "https://www.digikey.com/en/products/detail/diodes-incorporated/1N4148W-7-F/814371"
+		(property "Link" "https://www.digikey.com/en/products/detail/diodes-incorporated/1N4148W-7-F/815280"
 			(at 229.87 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -12033,7 +12033,7 @@
 				)
 			)
 		)
-		(property "Digi-Key Part No." ""
+		(property "Digi-Key Part No." "399-9741-ND"
 			(at 322.58 186.83 0)
 			(hide yes)
 			(show_name no)
@@ -12066,7 +12066,7 @@
 				)
 			)
 		)
-		(property "Link" ""
+		(property "Link" "https://www.digikey.com/en/products/detail/kemet/C315C474K5R5TA/3726125"
 			(at 322.58 186.83 0)
 			(hide yes)
 			(show_name no)
@@ -12172,7 +12172,7 @@
 				)
 			)
 		)
-		(property "Digi-Key Part No." ""
+		(property "Digi-Key Part No." "1N4148-TAPCT-ND"
 			(at 109.22 232.55 0)
 			(hide yes)
 			(show_name no)
@@ -12205,7 +12205,7 @@
 				)
 			)
 		)
-		(property "Link" ""
+		(property "Link" "https://www.digikey.com/en/products/detail/vishay-general-semiconductor-diodes-division/1N4148-TAP/3104053"
 			(at 109.22 232.55 0)
 			(hide yes)
 			(show_name no)
@@ -12334,7 +12334,7 @@
 				)
 			)
 		)
-		(property "Digi-Key Part No." ""
+		(property "Digi-Key Part No." "399-9741-ND"
 			(at 38.1 186.83 0)
 			(hide yes)
 			(show_name no)
@@ -12367,7 +12367,7 @@
 				)
 			)
 		)
-		(property "Link" ""
+		(property "Link" "https://www.digikey.com/en/products/detail/kemet/C315C474K5R5TA/3726125"
 			(at 38.1 186.83 0)
 			(hide yes)
 			(show_name no)
@@ -12473,7 +12473,7 @@
 				)
 			)
 		)
-		(property "Digi-Key Part No." ""
+		(property "Digi-Key Part No." "754-1264-ND"
 			(at 180.34 232.55 0)
 			(hide yes)
 			(show_name no)
@@ -12484,7 +12484,7 @@
 				)
 			)
 		)
-		(property "Link" ""
+		(property "Link" "https://www.digikey.com/en/products/detail/kingbright/WP7113ID/1747663"
 			(at 180.34 232.55 0)
 			(hide yes)
 			(show_name no)
@@ -12645,7 +12645,7 @@
 				)
 			)
 		)
-		(property "Link" "https://www.digikey.com/en/products/detail/diodes-incorporated/1N4148W-7-F/814371"
+		(property "Link" "https://www.digikey.com/en/products/detail/diodes-incorporated/1N4148W-7-F/815280"
 			(at 209.55 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -12925,7 +12925,7 @@
 				)
 			)
 		)
-		(property "Link" "https://www.digikey.com/en/products/detail/diodes-incorporated/1N4148W-7-F/814371"
+		(property "Link" "https://www.digikey.com/en/products/detail/diodes-incorporated/1N4148W-7-F/815280"
 			(at 168.91 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -13339,7 +13339,7 @@
 				)
 			)
 		)
-		(property "Digi-Key Part No." ""
+		(property "Digi-Key Part No." "470QBK-ND"
 			(at 251.46 247.79 0)
 			(hide yes)
 			(show_name no)
@@ -13350,7 +13350,7 @@
 				)
 			)
 		)
-		(property "Link" ""
+		(property "Link" "https://www.digikey.com/en/products/detail/yageo/CFR-25JB-52-470R/2211"
 			(at 251.46 247.79 0)
 			(hide yes)
 			(show_name no)
@@ -13478,7 +13478,7 @@
 				)
 			)
 		)
-		(property "Digi-Key Part No." ""
+		(property "Digi-Key Part No." "470QBK-ND"
 			(at 109.22 263.03 0)
 			(hide yes)
 			(show_name no)
@@ -13489,7 +13489,7 @@
 				)
 			)
 		)
-		(property "Link" ""
+		(property "Link" "https://www.digikey.com/en/products/detail/yageo/CFR-25JB-52-470R/2211"
 			(at 109.22 263.03 0)
 			(hide yes)
 			(show_name no)
@@ -13756,7 +13756,7 @@
 				)
 			)
 		)
-		(property "Digi-Key Part No." ""
+		(property "Digi-Key Part No." "399-9741-ND"
 			(at 38.1 202.07 0)
 			(hide yes)
 			(show_name no)
@@ -13789,7 +13789,7 @@
 				)
 			)
 		)
-		(property "Link" ""
+		(property "Link" "https://www.digikey.com/en/products/detail/kemet/C315C474K5R5TA/3726125"
 			(at 38.1 202.07 0)
 			(hide yes)
 			(show_name no)
@@ -13895,7 +13895,7 @@
 				)
 			)
 		)
-		(property "Digi-Key Part No." ""
+		(property "Digi-Key Part No." "399-9741-ND"
 			(at 180.34 186.83 0)
 			(hide yes)
 			(show_name no)
@@ -13928,7 +13928,7 @@
 				)
 			)
 		)
-		(property "Link" ""
+		(property "Link" "https://www.digikey.com/en/products/detail/kemet/C315C474K5R5TA/3726125"
 			(at 180.34 186.83 0)
 			(hide yes)
 			(show_name no)
@@ -14034,7 +14034,7 @@
 				)
 			)
 		)
-		(property "Digi-Key Part No." ""
+		(property "Digi-Key Part No." "399-9741-ND"
 			(at 251.46 186.83 0)
 			(hide yes)
 			(show_name no)
@@ -14067,7 +14067,7 @@
 				)
 			)
 		)
-		(property "Link" ""
+		(property "Link" "https://www.digikey.com/en/products/detail/kemet/C315C474K5R5TA/3726125"
 			(at 251.46 186.83 0)
 			(hide yes)
 			(show_name no)

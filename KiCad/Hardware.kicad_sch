@@ -782,7 +782,7 @@
 				)
 			)
 		)
-		(property "Link" ""
+		(property "Link" "https://www.digikey.com/en/products/detail/visual-communications-company-vcc/LFB063CTP/5723593"
 			(at 203.2 128 0)
 			(hide yes)
 			(show_name no)
@@ -1057,7 +1057,7 @@
 				)
 			)
 		)
-		(property "Link" ""
+		(property "Link" "https://www.digikey.com/en/products/detail/visual-communications-company-vcc/LFB063CTP/5723593"
 			(at 203.2 56 0)
 			(hide yes)
 			(show_name no)
@@ -1191,7 +1191,7 @@
 				)
 			)
 		)
-		(property "Link" ""
+		(property "Link" "https://www.digikey.com/en/products/detail/visual-communications-company-vcc/LFB063CTP/5723593"
 			(at 203.2 110 0)
 			(hide yes)
 			(show_name no)
@@ -1737,7 +1737,7 @@
 				)
 			)
 		)
-		(property "Link" ""
+		(property "Link" "https://www.digikey.com/en/products/detail/visual-communications-company-vcc/LFB063CTP/5723593"
 			(at 203.2 92 0)
 			(hide yes)
 			(show_name no)
@@ -1968,7 +1968,7 @@
 				)
 			)
 		)
-		(property "Value" "Magnet wire #22"
+		(property "Value" "Magnet Wire #24"
 			(at 127.38 128 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2001,7 +2001,7 @@
 				)
 			)
 		)
-		(property "Description" "22 AWG enamelled copper for the two-turn transformer secondary."
+		(property "Description" "24 AWG enamelled copper. Cut 0.15 m for the two-turn T101 secondary."
 			(at 119.38 128 0)
 			(hide yes)
 			(show_name no)
@@ -2153,7 +2153,7 @@
 				)
 			)
 		)
-		(property "Description" "Insulated stranded copper, 14–22 AWG. Maximum insulation OD 4.2 mm. Cut to deployment lengths."
+		(property "Description" "Insulated stranded copper, 14–22 AWG, maximum OD 4.2 mm. Cut one 5.10 m vertical and three 2.90 m radials."
 			(at 119.38 92 0)
 			(hide yes)
 			(show_name no)
@@ -2479,7 +2479,7 @@
 				)
 			)
 		)
-		(property "Link" ""
+		(property "Link" "https://www.digikey.com/en/products/detail/visual-communications-company-vcc/LFB063CTP/5723593"
 			(at 203.2 74 0)
 			(hide yes)
 			(show_name no)

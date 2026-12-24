@@ -23,11 +23,24 @@ The front silkscreen identifies all 27 SMD sites, the L101 tuning coil, the T101
 
 The [kit electronics order](../Manufacturing/1.2-prototype/THT-Kit/Electronics-BOM.csv) contains the manufacturer numbers for the 29 electronic and connector placements. Use the full kit BOM to source the mechanical and winding materials. The kit BOM counts each purchased core once. H203, H206 and H209 make T101. H202, H204 and H206 make L101. Supply solder and the adhesive used to secure the tuning bead and cap. One bag of Polycase SCREWS-MBR-100 supplies 100 individual boss screws. Each board uses four.
 
+## Ordering parts
+
+The [Excel purchasing BOM](../Manufacturing/1.2-prototype/SignalStreamer-BOM.xlsx) gives quantities for **one kit**. Choose one order sheet for the board you have. The corresponding kit sheet lists everything to pack, including the items sourced separately.
+
+| Board supplied | Distributor upload | Complete packing list |
+| --- | --- | --- |
+| Factory-populated PCB | **SMD order** or [SMD distributor CSV](../Manufacturing/1.2-prototype/SMD-PCBA/Distributor-BOM.csv) for J105, RV101 and five light pipes | **SMD kit** includes one populated board. The 27 parts on **Installed SMD** are already fitted. |
+| Bare PCB | **THT order** or [THT distributor CSV](../Manufacturing/1.2-prototype/THT-Kit/Distributor-BOM.csv) for all 29 hand-installed parts | **THT kit** includes one bare board. The five through-hole LEDs use the lid openings without light pipes. |
+
+1. Use the matching CSV if the importer cannot select a worksheet. The first row contains column headings. The quantities are individual pieces.
+2. In [DigiKey myLists](https://www.digikey.com/en/blog/q-a-from-digi-keys-list-management-webinar), map **DigiKey Part Number** and **Quantity**. In [Mouser FORTE](https://eu.mouser.com/en/help/tools/how-to-create-a-new-bom) or another distributor's importer, map **Manufacturer Part Number**, **Quantity** and, where available, **Manufacturer**. **Reference Designator** identifies the PCB positions. Review the matched parts, packaging and availability before ordering.
+3. Multiply each order by the number of kits of that type once. Combine J105 and RV101 across both orders. Source the board, machined case, mounting screws, toroid, bead, tube, ties and wire separately. For example, 100 kits in any mix use 400 mounting screws (four bags), 335 m of 24 AWG magnet wire and 1,380 m of antenna wire before cutting waste.
+
 ## Assembly details
 
 1. Populate the selected detector. The five LEDs are D103/105/107/109/111 on the SMD build and D203/205/207/209/211 on the kit. Both sets of optical centers have a 6.82 mm pitch. The assembly drawings mark the cathode of every diode. On the vertical glass diodes, bend the banded lead down into pad 1 and place the body at pad 2.
 2. For the hand kit, insert each WP7113ID with straight leads on its original 2.54 mm pitch. Seat the flange against the board and solder from the back. The square solder-side pad is the cathode. The Ø0.90 mm holes and 1.80 mm back pads match the original PCB. The 1.22 mm round front lands leave room for the alternative 0805 LED and its stencil apertures. The SMD build uses a VCC LFB063CTP pressed into each cover aperture from outside. [Kingbright WP7113ID package drawing](https://www.kingbrightusa.com/images/catalog/SPEC/WP7113ID.pdf)
-3. Assemble T101 on the T130-2 core. Wind 54 turns of 24 AWG for the primary and two turns of 22 AWG for the secondary, following the Rev 1.1 winding legend. On the assembly drawing, the outside and inside primary ends go to T101.4 (P) and T101.3 (P′). The outside and inside secondary ends go to T101.1 (S1) and T101.2 (S1′). Secure the toroid with three ties.
+3. Assemble T101 on the T130-2 core. Use 24 AWG magnet wire for all three windings. Cut 2.05 m for the 54-turn primary, 0.15 m for the two-turn secondary and 1.15 m for L101. On the assembly drawing, the outside and inside primary ends go to T101.4 (P) and T101.3 (P′). The outside and inside secondary ends go to T101.1 (S1) and T101.2 (S1′). Secure the toroid with three ties.
 4. Assemble L101 using the FB-31-4852 bead and the lipstick tube. Allow the adhesive to cure, wind 17 close-spaced turns of 24 AWG, and solder to L101.1 and L101.2. Position its axis through the center of the case opening. Use the four paired holes with straps up to 3.0 mm wide and 1.2 mm thick. Fit the straps around bare tube, with the locking heads away from RV101 and clear of the lid, bosses and tuning mechanism. Trim the tails. The original manual illustrates the winding and bead assembly. [Winding and deployment instructions](https://docs.google.com/document/d/1ixdft7eyVAQ5lvPSUMsNJx15NzzCWhzimSsPBIRxByI/edit)
 5. Solder the Amphenol 31-5431 at J105. Before mounting the board, thread the J104 radial through the lower hole W4 in the base. Route it beneath the PCB, around the inside of the mounting boss nearest J104 and clear of the BNC solder tails. Lay the other two radials in the BNC-end seam openings, J102 at W2 and J103 at W3. For the vertical, feed the board end of the lead through W1 from outside the detached cover. Pass it down through the outer 5.2 mm PCB relief hole, back up through the inner one and solder the stripped end to J101. Leave the cover free to slide along the wire for service. At each radial terminal, pass the insulated lead through its 5.2 mm PCB relief hole and solder the stripped end to the 2.45 mm plated hole. Allow 5.1 m for the vertical and 2.9 m per radial before end preparation. For 14 AWG stranded wire, select insulation up to 4.2 mm OD.
 6. In both builds, hand-solder the 2 kΩ Bourns PV36W202C01B00 at RV101. Adjust the top screw while observing the indicators. [Bourns PV36 datasheet](https://www.bourns.com/docs/Product-Datasheets/pv36.pdf)
@@ -66,10 +79,15 @@ FreeCAD reopened the native file and the two-solid machining STEP. The five opti
 
 ## Regenerating the manufacturing files
 
+Keep the workbook and CSVs in the same change as any schematic, PCB, mechanical or assembly revision that affects purchasing. Edit part data, references, variant selections and quantities in the [circuit](../KiCad/SignalStreamer.kicad_sch) and [hardware](../KiCad/Hardware.kicad_sch) sheets. Sync changed footprint fields to the PCB. Record changes such as new enclosure machining or wire cuts in the hardware fields and this guide. Update [purchasing rules](../tools/purchasing.py) and the [kit tests](../tools/test_purchasing.py) if the contents or assembly split changes.
+
+The manufacturing exporter builds the workbook and both distributor CSVs using the Python standard library. Regenerate them after changing the inputs. Keep order-specific quantities, prices and inventory in a separate working copy. Refresh [Schematic.pdf](../Schematic.pdf) with `kicad-cli sch export pdf -o Schematic.pdf KiCad/SignalStreamer.kicad_sch` when the printed schematic changes.
+
 Open [the KiCad project](../KiCad/SignalStreamer.kicad_pro) with KiCad 10 and its standard symbol, footprint and model libraries installed. The coil and BNC models travel with the project. The straight-lead kit LED uses the standard KiCad 5 mm LED model. The export tool requires Python 3.9 or newer and either librsvg's `rsvg-convert` or Inkscape for the printable assembly maps.
 
 ```sh
 python3 tools/export_manufacturing.py
+python3 tools/test_purchasing.py
 ```
 
 Use `--kicad-cli PATH` for a KiCad installation outside PATH or `--output DIR` for a separate output directory. The tool runs ERC, DRC and schematic/board parity, verifies the side of the silkscreen artwork, the physical pad types and the numbered nets for all 27 detector pairs, compares the manufacturer BOM with the placement coordinates, checks the two STEP populations and checks the stencil aperture count. The stock mounting bosses put the underside of the board at Y −10.16 mm. To refresh a fit study, export the board STEP using the absolute origin, rotate it −90° about X, then translate by (−90.025, −10.16, −88.0349) mm in the supplier coordinate system. Recheck both halves and the five optical axes.
@@ -78,7 +96,7 @@ Use `--kicad-cli PATH` for a KiCad installation outside PATH or `--output DIR` f
 
 The **Hardware validation** check runs for changes under `KiCad/`, `Mechanical/`, `Manufacturing/`, `tools/` and `.github/`. It refills a scratch copy of the PCB, checks ERC and DRC with schematic parity, and exercises the track and through-via rules with a deliberately undersized track and via in that copy. It traces the filled GND regions back to the J105 shield and checks that free GND vias contact pours on both faces.
 
-Both assembly exports must pass the manufacturing exporter. The seven Gerbers, separate plated and non-plated drill files, job file, BOMs, placement file and stencil are compared with the tracked outputs. If fabrication or placement data are stale, regenerate them using the command above and include the changed files in the PR.
+Both assembly exports must pass the manufacturing exporter. The seven Gerbers, separate plated and non-plated drill files, job file, BOMs, placement file and stencil are compared with the tracked outputs. Hardware validation also compares the Excel workbook contents and both distributor CSVs with fresh exports. If any outputs are stale, regenerate them using the command above and include the changed files in the PR.
 
 FreeCAD checks both fresh STEP populations in the native enclosure. It measures LED and light-pipe alignment, BNC registration, and L101 strap clearance to RV101 and the cover, and checks the two machining STEP solids against the enclosure. In the nominal Rev 1.2 models the optical axes must agree within 0.03 mm and the BNC barrel must center within 0.10 mm of its bore axis. Strap clearance must meet the documented 3.88 mm to RV101 and 0.65 mm to the cover, allowing 0.005 mm for rounding.
 

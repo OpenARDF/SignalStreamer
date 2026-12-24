@@ -16,6 +16,7 @@ from check_ground import check_ground
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from export_manufacturing import PROJECT, ROOT, VARIANTS, export, plot_bare_board
+from purchasing import WORKBOOK
 
 
 def comparable(name, data):
@@ -88,8 +89,9 @@ def validate(cli, output):
         subprocess.run([cli, "pcb", "drc", "--refill-zones", "--save-board", "--schematic-parity",
                         "--exit-code-violations", "-o", work / "refilled.rpt", layout], check=True)
         export(cli, output, work, project)
-        archive = "SignalStreamer-bare-board.zip"
-        check_files(saved / archive, output / archive)
+        # Both files are ZIP containers. Compare the workbook's actual XML, ignoring ZIP metadata.
+        for archive in ("SignalStreamer-bare-board.zip", WORKBOOK):
+            check_files(saved / archive, output / archive)
         for variant in VARIANTS:
             plots = work / ("plots-" + variant)
             plot_bare_board(cli, layout, plots, variant)

@@ -40,6 +40,7 @@ jobs:
       - name: Check design, manufacturing files and enclosure fit
         if: steps.changes.outputs.needed == 'true'
         run: |
+          "$KICAD_PYTHON" tools/test_purchasing.py
           "$KICAD_PYTHON" tools/ci/validate_hardware.py --output "$RUNNER_TEMP/hardware"
           "$FREECAD_PYTHON" tools/ci/check_fit.py "$RUNNER_TEMP/hardware"
       - name: Report result for unrelated changes

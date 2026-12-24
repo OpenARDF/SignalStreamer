@@ -164,7 +164,7 @@
 				)
 			)
 		)
-		(property "Link" "https://www.digikey.com/en/products/detail/diodes-incorporated/1N4148W-7-F/814371"
+		(property "Link" "https://www.digikey.com/en/products/detail/diodes-incorporated/1N4148W-7-F/815280"
 			(at 0 0 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -995,7 +995,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Digi-Key Part No." ""
+		(property "Digi-Key Part No." "399-9741-ND"
 			(at 0 0 90)
 			(layer "B.SilkS")
 			(hide yes)
@@ -1034,7 +1034,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Link" ""
+		(property "Link" "https://www.digikey.com/en/products/detail/kemet/C315C474K5R5TA/3726125"
 			(at 0 0 90)
 			(layer "B.SilkS")
 			(hide yes)
@@ -1532,7 +1532,7 @@
 				)
 			)
 		)
-		(property "Link" ""
+		(property "Link" "https://www.digikey.com/en/products/detail/liteon/LTST-C170KRKT/386779"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -2218,7 +2218,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Digi-Key Part No." ""
+		(property "Digi-Key Part No." "470QBK-ND"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -2231,7 +2231,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Link" ""
+		(property "Link" "https://www.digikey.com/en/products/detail/yageo/CFR-25JB-52-470R/2211"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -2611,7 +2611,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Digi-Key Part No." ""
+		(property "Digi-Key Part No." "1N4148-TAPCT-ND"
 			(at 0 0 180)
 			(layer "B.SilkS")
 			(hide yes)
@@ -2650,7 +2650,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Link" ""
+		(property "Link" "https://www.digikey.com/en/products/detail/vishay-general-semiconductor-diodes-division/1N4148-TAP/3104053"
 			(at 0 0 180)
 			(layer "B.SilkS")
 			(hide yes)
@@ -2899,7 +2899,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Digi-Key Part No." ""
+		(property "Digi-Key Part No." "1N4148-TAPCT-ND"
 			(at 0 0 180)
 			(layer "B.SilkS")
 			(hide yes)
@@ -2938,7 +2938,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Link" ""
+		(property "Link" "https://www.digikey.com/en/products/detail/vishay-general-semiconductor-diodes-division/1N4148-TAP/3104053"
 			(at 0 0 180)
 			(layer "B.SilkS")
 			(hide yes)
@@ -3475,7 +3475,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Digi-Key Part No." ""
+		(property "Digi-Key Part No." "399-9741-ND"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -3514,7 +3514,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Link" ""
+		(property "Link" "https://www.digikey.com/en/products/detail/kemet/C315C474K5R5TA/3726125"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -3741,7 +3741,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Digi-Key Part No." ""
+		(property "Digi-Key Part No." "1N4148-TAPCT-ND"
 			(at 0 0 90)
 			(layer "B.SilkS")
 			(hide yes)
@@ -3780,7 +3780,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Link" ""
+		(property "Link" "https://www.digikey.com/en/products/detail/vishay-general-semiconductor-diodes-division/1N4148-TAP/3104053"
 			(at 0 0 90)
 			(layer "B.SilkS")
 			(hide yes)
@@ -4510,7 +4510,7 @@
 				)
 			)
 		)
-		(property "Link" "https://www.digikey.com/en/products/detail/diodes-incorporated/1N4148W-7-F/814371"
+		(property "Link" "https://www.digikey.com/en/products/detail/diodes-incorporated/1N4148W-7-F/815280"
 			(at 0 0 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -4865,7 +4865,7 @@
 				)
 			)
 		)
-		(property "Link" ""
+		(property "Link" "https://www.digikey.com/en/products/detail/liteon/LTST-C170KRKT/386779"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -5121,7 +5121,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Digi-Key Part No." ""
+		(property "Digi-Key Part No." "754-1264-ND"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -5134,7 +5134,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Link" ""
+		(property "Link" "https://www.digikey.com/en/products/detail/kingbright/WP7113ID/1747663"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -5398,7 +5398,7 @@
 				)
 			)
 		)
-		(property "Link" ""
+		(property "Link" "https://www.digikey.com/en/products/detail/liteon/LTST-C170KRKT/386779"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -6084,7 +6084,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Digi-Key Part No." ""
+		(property "Digi-Key Part No." "399-9741-ND"
 			(at 0 0 270)
 			(layer "B.SilkS")
 			(hide yes)
@@ -6123,7 +6123,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Link" ""
+		(property "Link" "https://www.digikey.com/en/products/detail/kemet/C315C474K5R5TA/3726125"
 			(at 0 0 270)
 			(layer "B.SilkS")
 			(hide yes)
@@ -6809,7 +6809,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Digi-Key Part No." ""
+		(property "Digi-Key Part No." "470QBK-ND"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -6822,7 +6822,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Link" ""
+		(property "Link" "https://www.digikey.com/en/products/detail/yageo/CFR-25JB-52-470R/2211"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -7045,7 +7045,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Digi-Key Part No." ""
+		(property "Digi-Key Part No." "754-1264-ND"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -7058,7 +7058,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Link" ""
+		(property "Link" "https://www.digikey.com/en/products/detail/kingbright/WP7113ID/1747663"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -7815,7 +7815,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Digi-Key Part No." ""
+		(property "Digi-Key Part No." "399-9741-ND"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -7854,7 +7854,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Link" ""
+		(property "Link" "https://www.digikey.com/en/products/detail/kemet/C315C474K5R5TA/3726125"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -8623,7 +8623,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Digi-Key Part No." ""
+		(property "Digi-Key Part No." "754-1264-ND"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -8636,7 +8636,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Link" ""
+		(property "Link" "https://www.digikey.com/en/products/detail/kingbright/WP7113ID/1747663"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -8916,7 +8916,7 @@
 				)
 			)
 		)
-		(property "Link" "https://www.digikey.com/en/products/detail/diodes-incorporated/1N4148W-7-F/814371"
+		(property "Link" "https://www.digikey.com/en/products/detail/diodes-incorporated/1N4148W-7-F/815280"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -9261,7 +9261,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Digi-Key Part No." ""
+		(property "Digi-Key Part No." "754-1264-ND"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -9274,7 +9274,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Link" ""
+		(property "Link" "https://www.digikey.com/en/products/detail/kingbright/WP7113ID/1747663"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -9528,7 +9528,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Digi-Key Part No." ""
+		(property "Digi-Key Part No." "399-9741-ND"
 			(at 0 0 180)
 			(layer "B.SilkS")
 			(hide yes)
@@ -9567,7 +9567,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Link" ""
+		(property "Link" "https://www.digikey.com/en/products/detail/kemet/C315C474K5R5TA/3726125"
 			(at 0 0 180)
 			(layer "B.SilkS")
 			(hide yes)
@@ -10018,7 +10018,7 @@
 				)
 			)
 		)
-		(property "Link" ""
+		(property "Link" "https://www.digikey.com/en/products/detail/liteon/LTST-C170KRKT/386779"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -10274,7 +10274,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Digi-Key Part No." ""
+		(property "Digi-Key Part No." "399-9741-ND"
 			(at 0 0 180)
 			(layer "B.SilkS")
 			(hide yes)
@@ -10313,7 +10313,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Link" ""
+		(property "Link" "https://www.digikey.com/en/products/detail/kemet/C315C474K5R5TA/3726125"
 			(at 0 0 180)
 			(layer "B.SilkS")
 			(hide yes)
@@ -10539,7 +10539,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Digi-Key Part No." ""
+		(property "Digi-Key Part No." "399-9741-ND"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -10578,7 +10578,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Link" ""
+		(property "Link" "https://www.digikey.com/en/products/detail/kemet/C315C474K5R5TA/3726125"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -11752,7 +11752,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Digi-Key Part No." ""
+		(property "Digi-Key Part No." "399-9741-ND"
 			(at 0 0 90)
 			(layer "B.SilkS")
 			(hide yes)
@@ -11791,7 +11791,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Link" ""
+		(property "Link" "https://www.digikey.com/en/products/detail/kemet/C315C474K5R5TA/3726125"
 			(at 0 0 90)
 			(layer "B.SilkS")
 			(hide yes)
@@ -12174,7 +12174,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Digi-Key Part No." ""
+		(property "Digi-Key Part No." "399-9741-ND"
 			(at 0 0 180)
 			(layer "B.SilkS")
 			(hide yes)
@@ -12213,7 +12213,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Link" ""
+		(property "Link" "https://www.digikey.com/en/products/detail/kemet/C315C474K5R5TA/3726125"
 			(at 0 0 180)
 			(layer "B.SilkS")
 			(hide yes)
@@ -12439,7 +12439,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Digi-Key Part No." ""
+		(property "Digi-Key Part No." "470QBK-ND"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -12452,7 +12452,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Link" ""
+		(property "Link" "https://www.digikey.com/en/products/detail/yageo/CFR-25JB-52-470R/2211"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -12665,7 +12665,7 @@
 				)
 			)
 		)
-		(property "Link" ""
+		(property "Link" "https://www.digikey.com/en/products/detail/amphenol-rf/31-5431/80179"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -13206,7 +13206,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Digi-Key Part No." ""
+		(property "Digi-Key Part No." "470QBK-ND"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -13219,7 +13219,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Link" ""
+		(property "Link" "https://www.digikey.com/en/products/detail/yageo/CFR-25JB-52-470R/2211"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -13726,7 +13726,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Digi-Key Part No." ""
+		(property "Digi-Key Part No." "399-9741-ND"
 			(at 0 0 90)
 			(layer "B.SilkS")
 			(hide yes)
@@ -13765,7 +13765,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Link" ""
+		(property "Link" "https://www.digikey.com/en/products/detail/kemet/C315C474K5R5TA/3726125"
 			(at 0 0 90)
 			(layer "B.SilkS")
 			(hide yes)
@@ -14487,7 +14487,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Digi-Key Part No." ""
+		(property "Digi-Key Part No." "470QBK-ND"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -14500,7 +14500,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Link" ""
+		(property "Link" "https://www.digikey.com/en/products/detail/yageo/CFR-25JB-52-470R/2211"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -15084,7 +15084,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Digi-Key Part No." ""
+		(property "Digi-Key Part No." "399-9741-ND"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -15123,7 +15123,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Link" ""
+		(property "Link" "https://www.digikey.com/en/products/detail/kemet/C315C474K5R5TA/3726125"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -15564,7 +15564,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Digi-Key Part No." ""
+		(property "Digi-Key Part No." "754-1264-ND"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -15577,7 +15577,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Link" ""
+		(property "Link" "https://www.digikey.com/en/products/detail/kingbright/WP7113ID/1747663"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -16229,7 +16229,7 @@
 				)
 			)
 		)
-		(property "Link" "https://www.digikey.com/en/products/detail/diodes-incorporated/1N4148W-7-F/814371"
+		(property "Link" "https://www.digikey.com/en/products/detail/diodes-incorporated/1N4148W-7-F/815280"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -16584,7 +16584,7 @@
 				)
 			)
 		)
-		(property "Link" ""
+		(property "Link" "https://www.digikey.com/en/products/detail/liteon/LTST-C170KRKT/386779"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -16840,7 +16840,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Digi-Key Part No." ""
+		(property "Digi-Key Part No." "1N4148-TAPCT-ND"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -16853,7 +16853,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Link" ""
+		(property "Link" "https://www.digikey.com/en/products/detail/vishay-general-semiconductor-diodes-division/1N4148-TAP/3104053"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
